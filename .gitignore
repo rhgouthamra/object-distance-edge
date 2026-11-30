@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Datasets and training runs (large; rebuilt with scripts/prepare_data.py and scripts/train.py)
+data/
+datasets/
+runs/
+*.cache
+
+# Model files: only the fine-tuned PyTorch weights are kept in the repo.
+models/*
+!models/yolov8n_nav.pt
+!models/README.md
+yolov8n.pt
+
+# Large outputs
+results/**/*.mp4
+!results/tracking/cone_tracking.mp4

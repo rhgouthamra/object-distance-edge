@@ -1,0 +1,11 @@
+# Install PyTorch first, matching your CUDA (see README), e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+ultralytics>=8.3
+opencv-python
+numpy
+pyyaml
+onnx
+onnxslim
+onnxruntime-gpu==1.22.0   # CUDA 12 build, matches torch cu128; 1.23+ needs CUDA 13. CPU-only: `onnxruntime`
+ijson             # streams the 1.4 GB BDD100K label file
+pytest

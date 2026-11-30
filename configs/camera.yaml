@@ -1,0 +1,26 @@
+# Pinhole camera used for distance estimation and the bird's-eye view.
+#
+# The focal length in pixels comes from the physical focal length and pixel size:
+#     f_px (native) = focal_length_mm / (pixel_size_um / 1000)
+# It is then scaled to the resolution of the image actually processed:
+#     f_px (image)  = f_px (native) * image_width / native_width
+#
+# BDD100K does not publish its dash-cam intrinsics, so the default below is a
+# typical small robot / dash camera: Raspberry Pi Camera Module v2 (Sony IMX219).
+#   3.04 mm / 1.12 um = 2714 px at 3280 px width  ->  1059 px at 1280 px width
+#   horizontal FOV = 2 * atan(1640 / 2714) = 62.2 deg  (matches the datasheet)
+# Replace these with the numbers from scripts/calibrate_camera.py for a real camera.
+
+name: rpi_camera_v2_imx219
+focal_length_mm: 3.04
+pixel_size_um: 1.12
+native_width: 3280
+native_height: 2464
+
+# Optional: principal point as a fraction of image size (0.5 = image centre).
+cx_frac: 0.5
+cy_frac: 0.5
+
+# Mounting, used only by the ground-plane distance check and the bird's-eye view.
+camera_height_m: 1.30   # lens height above the road
+pitch_deg: 0.0          # positive = camera tilted down

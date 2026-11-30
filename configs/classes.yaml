@@ -1,0 +1,21 @@
+# Detection classes and the real-world size used for distance estimation.
+#
+# real_height_m is the physical height of the object as it appears inside a
+# tight bounding box. Distance is computed with the pinhole model
+#     Z = f_y * real_height_m / box_height_px
+# so these numbers directly scale every distance: change them to match the
+# objects in your own environment (e.g. small 30 cm training cones for an RC robot).
+
+classes:
+  - id: 0
+    name: cone
+    label: Cone
+    real_height_m: 0.70     # standard road traffic cone (28 in)
+  - id: 1
+    name: barrier
+    label: Barrier
+    real_height_m: 1.00     # roadwork vertical guide panel / channeliser on its base
+  - id: 2
+    name: stop_sign
+    label: Stop Sign
+    real_height_m: 0.75     # octagonal stop-sign plate (30 in), plate only, not the post

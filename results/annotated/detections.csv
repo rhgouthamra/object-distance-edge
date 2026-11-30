@@ -1,0 +1,27 @@
+frame,class,confidence,distance_m
+bdd_b27fdbad-ae939e31.jpg,Stop Sign,0.669,20.54
+bdd_b44f2475-c80a51b7.jpg,Stop Sign,0.762,26.28
+bdd_b44f2475-c80a51b7.jpg,Stop Sign,0.545,24.95
+bdd_b4712ebe-91e430b2.jpg,Stop Sign,0.862,22.52
+bdd_b4712ebe-91e430b2.jpg,Stop Sign,0.780,20.76
+coco_000000424975.jpg,Stop Sign,0.685,11.58
+coco_000000424975.jpg,Stop Sign,0.612,7.32
+coco_000000499181.jpg,Stop Sign,0.789,11.24
+coco_000000499181.jpg,Stop Sign,0.406,30.90
+cone_73cf70be-11e2-41d6-8035-ce346fdd5d68.jpg,Cone,0.828,17.51
+cone_73cf70be-11e2-41d6-8035-ce346fdd5d68.jpg,Cone,0.642,31.66
+cone_73cf70be-11e2-41d6-8035-ce346fdd5d68.jpg,Cone,0.497,35.26
+cone_73cf70be-11e2-41d6-8035-ce346fdd5d68.jpg,Cone,0.494,38.48
+cone_73cf70be-11e2-41d6-8035-ce346fdd5d68.jpg,Cone,0.472,37.32
+cone_73cf70be-11e2-41d6-8035-ce346fdd5d68.jpg,Cone,0.353,59.85
+cone_99293b66-9449-427d-975b-b6a8d82f4648.jpg,Barrier,0.752,12.82
+cone_99293b66-9449-427d-975b-b6a8d82f4648.jpg,Barrier,0.505,11.33
+cone_99293b66-9449-427d-975b-b6a8d82f4648.jpg,Barrier,0.503,19.55
+cone_99293b66-9449-427d-975b-b6a8d82f4648.jpg,Cone,0.453,30.42
+cone_99293b66-9449-427d-975b-b6a8d82f4648.jpg,Cone,0.398,17.26
+cone_99293b66-9449-427d-975b-b6a8d82f4648.jpg,Cone,0.358,39.95
+cone_cc4e0f01-5f8d-472f-9fc6-2347cfc52335.jpg,Cone,0.833,21.77
+cone_cc4e0f01-5f8d-472f-9fc6-2347cfc52335.jpg,Cone,0.814,29.08
+cone_cc4e0f01-5f8d-472f-9fc6-2347cfc52335.jpg,Cone,0.803,14.34
+cone_cc4e0f01-5f8d-472f-9fc6-2347cfc52335.jpg,Cone,0.709,39.33
+cone_cc4e0f01-5f8d-472f-9fc6-2347cfc52335.jpg,Cone,0.498,39.45
